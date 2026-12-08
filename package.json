@@ -1,0 +1,17 @@
+{
+    "version":  "2.2.0",
+    "name":  "ziff-gems-local",
+    "description":  "ZIFF GEMS offline localhost platform",
+    "scripts":  {
+                    "setup:owner":  "node scripts/setup-owner.js",
+                    "check":  "node --check public/app.js \u0026\u0026 node --check public/upgrade.js \u0026\u0026 node --check lib/product-fields.js \u0026\u0026 node --check server/server.js \u0026\u0026 node --check scripts/prepare-204-photos.js",
+                    "photos:prepare":  "node scripts/prepare-204-photos.js",
+                    "start":  "node server/server.js",
+                    "test":  "node tests/local-smoke.js",
+                    "dev":  "node --watch server/server.js"
+                },
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "private":  true
+}
